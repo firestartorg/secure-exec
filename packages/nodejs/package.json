@@ -125,7 +125,7 @@
     "sucrase": "^3.35.0",
     "text-encoding-utf-8": "^1.0.2",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.8",
+    "vitest": "^3.2.6",
     "whatwg-url": "^15.1.0"
   }
 }
